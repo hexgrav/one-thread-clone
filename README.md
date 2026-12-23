@@ -5,7 +5,7 @@ A self-hosted recreation of **https://ysuriadesign.co/** ("One Thread"): the sam
 - **Live (HexGrave):** https://hexgrav.github.io/one-thread-hexgrave/
 - **Deploy repo (dist):** https://github.com/hexgrav/one-thread-hexgrave
 
-It was built frame by frame against the live site and verified with the `reanimate` toolkit (frame comparison, contact sheets, GPU trace comparison). See [docs/VERIFICATION.md](docs/VERIFICATION.md) for commands, numbers and evidence.
+It was built frame by frame against the live site and verified with the `reanimate` toolkit (frame comparison, contact sheets, GPU trace comparison). See [docs/VERIFICATION.md](docs/VERIFICATION.md) for commands, numbers and evidence. Full project map: [docs/PROJECT-DOC.md](docs/PROJECT-DOC.md).
 
 There are two modes, switched in **one config file** (`config/site.config.js`):
 
